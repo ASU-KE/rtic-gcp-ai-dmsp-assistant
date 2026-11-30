@@ -102,25 +102,21 @@ steps:
 
   - id: rollout api
     name: "gcr.io/cloud-builders/kubectl"
+    entrypoint: "bash"
     args:
-      [
-        "rollout",
-        "restart",
-        "deployment/${_ENVIRONMENT}-ai-dmsp-api-deployment",
-        "-n",
-        "${_ENVIRONMENT}-default"
-      ]
+      - "-c"
+      - |
+        set -e
+        kubectl rollout restart deployment/${_ENVIRONMENT}-ai-dmsp-api-deployment -n ${_ENVIRONMENT}-default
 
   - id: rollout React
     name: "gcr.io/cloud-builders/kubectl"
+    entrypoint: "bash"
     args:
-      [
-        "rollout",
-        "restart",
-        "deployment/${_ENVIRONMENT}-ai-dmsp-react-deployment",
-        "-n",
-        "${_ENVIRONMENT}-default"
-      ]
+      - "-c"
+      - |
+        set -e
+        kubectl rollout restart deployment/${_ENVIRONMENT}-ai-dmsp-react-deployment -n ${_ENVIRONMENT}-default
 
   # Ensure Workload Identity permissions are in place correctly
   - id: Setup workload identity permissions
