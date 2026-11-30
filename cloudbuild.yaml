@@ -110,10 +110,6 @@ steps:
         "-n",
         "${_ENVIRONMENT}-default"
       ]
-    env:
-      - "CLOUDSDK_COMPUTE_ZONE=${_GKE_LOCATION}"
-      - "CLOUDSDK_CONTAINER_CLUSTER=${_GKE_CLUSTER}"
-      - "GCLOUD_PROJECT=$PROJECT_ID"
 
   - id: rollout React
     name: "gcr.io/cloud-builders/kubectl"
@@ -125,10 +121,6 @@ steps:
         "-n",
         "${_ENVIRONMENT}-default"
       ]
-    env:
-      - "CLOUDSDK_COMPUTE_ZONE=${_GKE_LOCATION}"
-      - "CLOUDSDK_CONTAINER_CLUSTER=${_GKE_CLUSTER}"
-      - "GCLOUD_PROJECT=$PROJECT_ID"
 
   # Ensure Workload Identity permissions are in place correctly
   - id: Setup workload identity permissions
