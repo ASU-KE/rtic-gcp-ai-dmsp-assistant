@@ -82,6 +82,15 @@ steps:
         gcloud secrets versions access latest --secret=${_SSL_KEY_SECRET_FILE} > /workspace/k8s-manifests/${_KUST_BUILD_DIR}/tls.key
         gcloud secrets versions access latest --secret=${_KUST_SECRET_FILE} > /workspace/k8s-manifests/${_KUST_BUILD_DIR}/secrets/kustomization.yaml
 
+  - id: get-credentials
+    name: "gcr.io/cloud-builders/gcloud"
+    entrypoint: "bash"
+    args:
+      - "-c"
+      - |
+        gcloud container fleet memberships get-credentials ${_GKE_CLUSTER} \
+          --project $PROJECT_ID
+
   - id: deploy to GKE
     name: "gcr.io/cloud-builders/kubectl"
     args:
