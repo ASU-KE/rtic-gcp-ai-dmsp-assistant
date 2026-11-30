@@ -93,14 +93,12 @@ steps:
 
   - id: deploy to GKE
     name: "gcr.io/cloud-builders/kubectl"
+    entrypoint: "bash"
     args:
-      - "apply"
-      - "-k"
-      - "k8s-manifests/${_KUST_BUILD_DIR}"
-    env:
-      - "CLOUDSDK_COMPUTE_ZONE=${_GKE_LOCATION}"
-      - "CLOUDSDK_CONTAINER_CLUSTER=${_GKE_CLUSTER}"
-      - "GCLOUD_PROJECT=$PROJECT_ID"
+      - "-c"
+      - |
+        set -euo pipefail
+        kubectl apply -k manifests/${_KUST_BUILD_DIR}
 
   - id: rollout api
     name: "gcr.io/cloud-builders/kubectl"
@@ -134,18 +132,18 @@ steps:
 
   # Ensure Workload Identity permissions are in place correctly
   - id: Setup workload identity permissions
-    name: "gcr.io/cloud-builders/gcloud"
+    name: 'gcr.io/cloud-builders/gcloud'
     entrypoint: "bash"
     args:
       - -c
       - |
-        gcloud container clusters get-credentials ${_GKE_CLUSTER} --region ${_GKE_LOCATION} --project ${PROJECT_ID} && \
+        gcloud container fleet memberships get-credentials ${_GKE_CLUSTER} --project ${PROJECT_ID} && \
         ./workload-identity-setup.sh
     env:
-      - "PROJECT_ID=${PROJECT_ID}"
-      - "_GSA_NAME=${_GSA_NAME}"
-      - "_KSA_NAME=${_KSA_NAME}"
-      - "_GKE_NAMESPACE_NAME=${_GKE_NAMESPACE_NAME}"
+    - 'PROJECT_ID=${PROJECT_ID}'
+    - '_GSA_NAME=${_GSA_NAME}'
+    - '_KSA_NAME=${_KSA_NAME}'
+    - '_GKE_NAMESPACE_NAME=${_GKE_NAMESPACE_NAME}'
 
 availableSecrets:
   secretManager:
