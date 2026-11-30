@@ -98,7 +98,7 @@ steps:
       - "-c"
       - |
         set -euo pipefail
-        kubectl apply -k manifests/${_KUST_BUILD_DIR}
+        kubectl apply -k k8s-manifests/${_KUST_BUILD_DIR}
 
   - id: rollout api
     name: "gcr.io/cloud-builders/kubectl"
