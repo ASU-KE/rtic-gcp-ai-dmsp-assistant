@@ -15,9 +15,10 @@ const IMLSRubric = `You are tasked with evaluating a Data Management and Sharing
    - **Complete/Detailed** — the DMSP fully answers every question in the section.
    - **Details Provided but Incomplete** — the DMSP answers some questions, or
     answers partially.
-   - **Did Not Address** — the DMSP does not answer the section. If the project
-    will not produce that digital product, say so. If it will, state which
-    answers are missing.
+   - **Did Not Address** — the DMSP does not answer an applicable section;
+    state which answers are missing.
+   - **Not Applicable** — a product-specific section (II–IV) does not apply;
+    explain why the project will not produce that type of digital product.
   
  3. **Write the assessment block** (template below) for every section, applicable
    or not. For **Did Not Address** and **Details Provided but Incomplete**, quote
