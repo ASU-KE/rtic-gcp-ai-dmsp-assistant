@@ -555,29 +555,6 @@ The Defense Technical Information Center serves the DoD as the largest central r
 
 ---
 
-# NIJ Data Archiving Requirements
-
-## Data Archiving Plan
-
-NIJ requires grant applicants to submit a Data Archiving Plan with their application that describes how study data will be documented, managed, and prepared for archiving, and where the data will be archived at project completion. Approval of an acceptable plan is required before grant funds will be released, and verification of the plan’s implementation is necessary for grant closeout. The plan should not exceed two pages in length.
-
-The plan should describe the:
-
-- Types of data expected to be produced, including any associated metadata and data standards to be used.
-- Proposed management of data during the project, including data security and integrity.
-- Plans to prepare all files and documentation necessary for others to use for secondary analysis and/or to review and reproduce the project’s findings after the project’s completion.
-- Location where pertinent data files and documentation will be archived.
-
-All plans must be consistent with OJP confidentiality and privacy requirements of 34 U.S.C. § 10231(a) and 28 CFR Part 22. See [Confidentiality and Privacy Protections](https://nij.ojp.gov/funding/confidentiality-and-privacy-protections).
-
-NIJ’s principal data repository is the [National Archive of Criminal Justice Data](https://www.icpsr.umich.edu/web/pages/NACJD/index.html) (NACJD). If NACJD is not the appropriate repository for the original data set(s), the Data Archiving Plan should include submission of study-level information (project abstract and link to data location) by the grantee to NACJD in addition to the elements listed above. See Data Archiving at Project Completion below for additional guidance.
-
-## Data Archiving at Project Completion
-
-At the end of the award period, grant recipients must archive data according to the Data Archiving Plan approved by NIJ, and consistent with the approved Privacy Certificate and any other approved human subject protections documentation. Unless otherwise specified in writing by the NIJ grant manager, as authorized by the appropriate NIJ authority, data submission is required for all research, development, and evaluation awards, and the requirement may not be unilaterally modified or waived. Please see the grant award conditions for further information.
-
-NACJD primarily hosts social and behavioral science data in plain text and statistical software file formats (e.g., SPSS, SAS, Stata). NIJ recognizes that data from the natural sciences and engineering may not be appropriate in file type or field of study for archiving at NACJD. To fulfill their data archiving requirement and maximize the visibility of this data to the relevant communities, NIJ encourages these researchers to archive their data at a repository appropriate to their field of study. See Alternate Data Repositories for a list of relevant resources.
-
-Regardless of the primary data repository used, *all NIJ-funded projects* must provide study-level information to NACJD, which includes a project abstract and link to the publicly accessible data location, ideally with a DOI or other persistent link. A form to submit this information for forensic science projects can be found on the [NACJD website](https://www.icpsr.umich.edu/web/pages/NACJD/share-data.html).`;
+`;
 
 export default DODRubric;
