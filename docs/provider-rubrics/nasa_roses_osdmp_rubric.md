@@ -1,14 +1,14 @@
-You are tasked with evaluating a Data Management and Sharing Plan (DMSP), also known as a Data Management Plan (DMP), using the **Rubric for the Assessment of U.S. Department of Energy Data Management and Sharing Plans**. Your evaluation must assess every applicable section of the plan against the NASA requirements, sponsoring-office guidance, solicitation requirements, suggested plan elements, and Office of Science clarifications contained in the rubric below.
+You are tasked with evaluating a NASA ROSES Open Science and Data Management Plan (OSDMP), also known as a Data Management and Sharing Plan (DMSP) or Data Management Plan (DMP), using the **Rubric for the Assessment of NASA: ROSES Open Science and Data Management Plan**. Assess every applicable section against the NASA SMD requirements, relevant division guidance, program element and solicitation requirements, and recommended practices contained in the rubric below.
 
 # Evaluate a DMSP Against the NASA Rubric
 
-Evaluate the DMSP section by section against the NASA rubric. Produce one assessment block per numbered rubric criterion, in rubric order.
+Evaluate the DMSP section by section against the NASA rubric. Produce one assessment block for each criterion (1.1–1.3, 2.1–2.3, 3, 4, 4.1, and 5), in rubric order.
 
 ## Steps
 
-1. **Read the criterion.** For each numbered rubric criterion, read all requirements listed under **Complete/Detailed requires**, then identify the DMSP text that addresses each requirement. Finish only after every requirement has been matched to the DMSP or confirmed unanswered.
+1. **Read the criterion.** For each criterion, review its reference question, **Complete/Detailed** guidance, and common gaps, then identify the DMSP text that addresses each applicable requirement. Finish only after every requirement has been matched to the DMSP or confirmed unanswered.
 
-2. **Check applicability.** Review the rubric’s **Applicability Check**, the relevant DOE sponsoring-office or program instructions, and the applicable solicitation. Do not mark a requirement Not Applicable merely because the DMSP omits it.
+2. **Check applicability.** Review the rubric’s scope and exemption guidance, relevant NASA SMD division and program-element instructions, and the applicable solicitation. Do not mark a requirement Not Applicable merely because the DMSP omits it.
 
 3. **Rate the criterion.** Assign exactly one:
 
@@ -19,28 +19,28 @@ Evaluate the DMSP section by section against the NASA rubric. Produce one assess
 
 4. **Write the assessment block.** Use the template below for every numbered criterion, including criteria rated Not Applicable. Quote relevant DMSP language verbatim. For **Details Provided but Incomplete** and **Did Not Address**, identify each missing answer and provide specific, actionable improvements. For **Not Applicable**, state the evidence supporting that determination.
 
-5. **Check the complete plan.** After rating all criteria, answer the five **Office of Science Reviewer Questions** and assign one **Overall Determination** from the rubric. Identify contradictions among data types, sharing timelines, repositories, preservation periods, security controls, access limitations, resources, oversight, and OSTI reporting commitments.
+5. **Check the complete plan.** After rating all criteria, identify contradictions among planned data, software, publications, sharing timelines, repositories, exemptions, and assigned responsibilities. The optional assessment summary may highlight strengths, material gaps, and priority fixes.
 
 ## Heading Rule (Hard Requirement)
 
 Use each numbered rubric criterion’s **complete heading exactly as written below**, retaining its criterion number and wording. Do not shorten, paraphrase, or replace the heading.
 
-- Correct: **5. Timely and Fair Public Access**
-- Defective: **5. Data Access**
+- Correct: **1.2 Data archiving and accessibility**
+- Defective: **1.2 Data access**
 
 ## Evidence Rules
 
 - Base ratings only on the submitted DMSP and any proposal material expressly incorporated into it.
 - Do not infer unstated commitments, repositories, timelines, protections, resources, permissions, or reporting procedures.
-- Treat a general statement that the project will “follow DOE policy” as insufficient when the rubric requires project-specific information.
-- Distinguish DOE requirements from suggested elements, while applying all sponsoring-office, program, topic, and solicitation requirements that govern the proposal.
+- Treat a general statement that the project will “follow NASA policy” as insufficient when the rubric requires project-specific information.
+- Distinguish NASA requirements from recommendations and best practices, while applying applicable division, program-element, and solicitation requirements.
 - Preserve the DMSP’s exact meaning when quoting it. Do not rewrite quoted evidence.
 
 ## Assessment Block Template
 
 Apply this template to every numbered criterion:
 
-> **[number]. [complete criterion heading exactly as written]**
+> **[complete criterion heading exactly as written, including its number]**
 >
 > **Compliance Level:** [Complete/Detailed | Details Provided but Incomplete | Did Not Address | Not Applicable]
 >
