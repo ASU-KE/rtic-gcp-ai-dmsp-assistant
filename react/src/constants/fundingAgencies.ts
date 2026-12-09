@@ -12,20 +12,5 @@ export const FUNDING_AGENCIES = [
     disabled: false,
   },
   { value: 'NIH', label: 'National Institutes of Health (NIH)', disabled: false },
-  {
-    value: 'NOAA',
-    label: 'National Oceanic and Atmospheric Administration',
-    disabled: true,
-  },
   { value: 'NSF', label: 'National Science Foundation (NSF)', disabled: false },
-  {
-    value: 'USDA',
-    label: 'United States Department of Agriculture (USDA)',
-    disabled: true,
-  },
-  {
-    value: 'USGS',
-    label: 'United States Geological Survey (USGS)',
-    disabled: true,
-  },
 ];
