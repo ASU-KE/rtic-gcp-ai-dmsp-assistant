@@ -17,6 +17,7 @@ export enum FundingAgency {
   NOAA = 'NOAA',
   USDA = 'USDA',
   USGS = 'USGS',
+  IMLS = 'IMLS',
 }
 
 @Entity()

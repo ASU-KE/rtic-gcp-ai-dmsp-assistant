@@ -10,6 +10,7 @@ import html2pdf from 'html2pdf.js';
 import 'github-markdown-css/github-markdown-light.css';
 
 import { DownloadIcon, CheckIcon, CopyIcon } from '../../components';
+import { FUNDING_AGENCIES } from '../../constants/fundingAgencies';
 import '../../App.css';
 
 type FormValues = {
@@ -200,28 +201,12 @@ export function SubmitDmpId() {
                 defaultValue="NSF"
                 disabled={submissionInProgress}
               >
-                <option value="NSF">NSF</option>
-                <option value="DOD" disabled>
-                  DOD (Coming)
-                </option>
-                <option value="DOE" disabled>
-                  DOE (Coming)
-                </option>
-                <option value="NASA" disabled>
-                  NASA (Coming)
-                </option>
-                <option value="NIH" disabled>
-                  NIH (Coming)
-                </option>
-                <option value="NOAA" disabled>
-                  NOAA (Coming)
-                </option>
-                <option value="USDA" disabled>
-                  USDA (Coming)
-                </option>
-                <option value="USGS" disabled>
-                  USGS (Coming)
-                </option>
+                {FUNDING_AGENCIES.map(({ value, label, disabled }) => (
+                  <option key={value} value={value} disabled={disabled}>
+                    {label}
+                    {disabled ? ' (Coming)' : ''}
+                  </option>
+                ))}
               </Form.Select>
             </Form.Group>
 
