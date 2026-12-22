@@ -36,7 +36,7 @@
     "express-session": "^1.18.2",
     "json-schema-to-ts": "^3.1.1",
     "morgan": "^1.10.0",
-    "mysql2": "^3.14.0",
+    "mysql2": "^3.25.0",
     "node-cache": "^5.1.2",
     "passport": "^0.6.0",
     "passport-local": "^1.0.0",
